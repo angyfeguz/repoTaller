@@ -1,0 +1,9 @@
+edad = int(input("Ingresa tu edad: "))
+if edad <= 4:
+    print ("Entrada gratuita")
+elif edad > 4 and edad <=12:
+    print ("boleto infantil, costo $40.00")
+elif edad >=13 and edad <=59:
+    print("Boleto genral, $70")
+else:
+    print("Adulto mayor, descuento, paga $35")
